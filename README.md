@@ -204,7 +204,7 @@ On a real aircraft, ArduPilot's own battery failsafe (the `BATT_*` parameters) r
 - [x] Battery decision logic with unit tests
 - [x] Supervisor loop with a fake drone for tests
 - [x] Stale-position detection
-- [ ] Mission state machine and logging
+- [x] Mission state machine and logging
 - [ ] Guidance toward a moving target
 - [ ] Ground control application
 - [ ] ESP32 ground sensor over Wi-Fi
